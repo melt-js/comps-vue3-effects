@@ -1,0 +1,13 @@
+{
+  "protocol": "melt-vtj/1",
+  "package": "@melt-js/comps-vue3-effects",
+  "version": "2026.12.8-2",
+  "library": "MeltCompsVue3Effects",
+  "assetsLibrary": "MeltCompsVue3EffectsMaterial",
+  "components": [
+    "EffectsGlowBorder"
+  ],
+  "material": "729402dbd41d7028/material.js",
+  "hel": "729402dbd41d7028/hel.js",
+  "umd": "729402dbd41d7028/umd.js"
+}
